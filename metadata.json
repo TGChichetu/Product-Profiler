@@ -1,0 +1,8 @@
+{
+  "name": "LensAI Product Explorer",
+  "description": "An AR-style product explorer that identifies objects, fetches real-time market data via Google Search, and provides an audio narration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
